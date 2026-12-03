@@ -8,6 +8,4 @@ Take your time, follow the steps carefully, and let's put your quadruped togethe
 
 ---
 
-:in-progress
-
-<!-- :assembly{root="tny-360-v2"} -->
+:assembly{root="tny-360-v2"}

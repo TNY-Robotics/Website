@@ -18,13 +18,7 @@
         {
             "name": "Final Assembly",
             "content": [
-                {
-                    "component": "p",
-                    "text": "Congratulations! You have completed the assembly of your TNY-360 V2 🥳 !",
-                    "props": {
-                        "class": "text-xl font-bold"
-                    }
-                }
+                "**Congratulations! You have completed the assembly of your TNY-360 V2 🥳 !**"
             ],
             "image": ""
         }

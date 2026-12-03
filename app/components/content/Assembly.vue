@@ -36,11 +36,11 @@
                 </div>
             </div>
         </div>
-        <UModal fullscreen v-model:open="menuModalOpen">
+        <!-- <UModal fullscreen v-model:open="menuModalOpen">
             <template #content>
                 content
             </template>
-        </UModal>
+        </UModal> -->
     </div>
 </template>
 
