@@ -1,7 +1,7 @@
 <template>
-    <h2 :id="props.id" class="text-2xl font-bold mb-4">
+    <h1 :id="props.id" class="text-2xl font-bold mb-4">
         <slot />
-    </h2>
+    </h1>
 </template>
 
 <script setup lang="ts">

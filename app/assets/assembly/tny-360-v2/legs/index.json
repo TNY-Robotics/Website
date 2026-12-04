@@ -1,26 +1,56 @@
 {
-    "name": "Assembly Steps (General)",
+    "name": "Legs",
     "steps": [
+        { "link": "./bottom.json" },
+        { "link": "./top.json" },
         {
-            "name": "Bottom Assembly",
+            "name": "Top & Bottom Assembly",
             "content": [
-                "See guide: legs/bottom.json"
+                "Let's now combine the `Leg-Bottom` and `Leg-Top` assemblies to make a complete leg!",
+                "## Screw the Bottom to the Top",
+                "Use one screw from the servomotor bag to screw the `Leg-Bottom` assembly to the `Leg-Top` assembly.",
+                "::info-box{type=\"warning\", title=\"Check the markings\"}",
+                "Each joint of the TNY-360 has a marking to help you align the parts.\n",
+                "Make sure to align the markings on the two parts of a joint before screwing them together.",
+                "If the markings don't perfectly align, use the closest alignment possible.",
+                "::"
             ]
         },
         {
-            "name": "Decoration Assembly",
+            "name": "Cable Management (Bottom)",
             "content": [
-                "Place clips in Bottom Deco Top & Bottom Deco Bottom",
-                "Clip Bottom Deco Top & Bottom to Bottom Deco Base",
-                "Place clips in Bottom Deco Base",
-                "Clip Bottom Deco Base to Bottom"
+                "Now that the `Leg-Bottom` and `Leg-Top` assemblies are screwed together, let's guide the cables cleanly through the leg.",
+                "## 1 - The Bottom Cable Holder",
+                "Take the small `Leg-Bottom Cable Holder` part, and clip it on the side of the `Leg-Top` part.",
+                "Once that's done, slide each wire of the servomotor and the contact sensor in the cable holder.",
+                "::info-box{type=\"tip\", title=\"Use a small screwdriver\"}",
+                "Use a small screwdriver to help increase the space between the servomotor and the cable holder, to help you slide the wires in.",
+                "::",
+                "Make sure to leave a little slack in the wires, so that the leg can move freely without pulling on them."
             ]
         },
         {
-            "name": "Paw Assembly",
+            "name": "Cable Management (Top)",
             "content": [
-                "Place magnet in Paw",
-                "Attach Paw to Bottom"
+                "Let's continue guiding the cables with the top cable holder.",
+                "## 2 - The Top Cable Holder",
+                "Group the servomotor and contact sensor wires together, and pull them straight up along the `Leg-Top` part.  ",
+                "Then, take the small `Leg-Top Cable Holder`, and clip it on top of the wires to hold them in place.\n",
+                "Use a small flat tool (the clip tool for example) to help you clip the cable holder in place if needed.",
+                "::info-box{type=\"warning\", title=\"Don't pinch the wires\"}",
+                "Be careful not to pinch the wires when clipping the cable holder in place.  ",
+                "Once clipped, check that the wires can move freely and are not pinched or pulled in any way.",
+                "::"
+            ]
+        },
+        {
+            "name": "No covers yet?",
+            "content": [
+                "**We won't add the decorative covers yet**, but don't worry, we'll get to that in a bit.\n",
+                "We'll first need to attach the legs to the torso, and then we'll add the covers to finish the assembly and cover the screws.\n",
+                "## Build the other legs",
+                "Before we start assembling the torso, make sure you have all four legs (FL, BL, BR, FR) ready, and that they are all correctly assembled and wired.\n",
+                "If you need to, you can go back and check the previous steps to make sure everything is done correctly :)"
             ]
         }
     ]

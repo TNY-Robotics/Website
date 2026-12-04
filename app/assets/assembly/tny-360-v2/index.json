@@ -18,7 +18,15 @@
         {
             "name": "Final Assembly",
             "content": [
-                "**Congratulations! You have completed the assembly of your TNY-360 V2 🥳 !**"
+                "# Congratulations! You have completed the assembly of your TNY-360 V2 🥳 !",
+                "<br />",
+                "*... And now what?*\n",
+                "Head over to the [Use It!](/docs/tny-360/use-it) guide to learn how to power on your robot, and start using it!",
+                "<br />",
+                "<br />",
+                "::center",
+                ":big-button{href=\"/docs/tny-360/use-it\" label=\"Use It!\" icon=\"lucide:gamepad-2\" inline=true}",
+                "::"
             ],
             "image": ""
         }

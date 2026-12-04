@@ -4,7 +4,7 @@
             <UIcon :name="boxIcon" class="w-5 h-5" />
             <h3 class="font-bold">{{ props.title }}</h3>
         </div>
-        <div class="px-4">
+        <div class="m-4">
             <slot />
         </div>
     </div>

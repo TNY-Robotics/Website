@@ -2,41 +2,91 @@
     "name": "Final Assembly",
     "steps": [
         {
-            "name": "Final double-check",
+            "name": "Double Check!",
             "content": [
-                "Double check! You are about to close your robot, double-check every connection, every screw, every cable orientation, every board."
+                "::info-box{type=\"danger\" , title=\"We are now at the final steps of the assembly!\"}",
+                "Before we start to close the robot, it's a good idea to double check that everything is in place, oriented and connected properly.",
+                "::"
             ]
         },
         {
-            "name": "Adding Leg Top Decoration",
+            "name": "Close Torso",
             "content": [
-                "Place the decoration on the top of the legs (step to confirm)"
+                "It's time to close this robot!",
+                "## 1 - Place the Torso-Top part",
+                "Take the `Torso-Top` part, and place it on top of the torso, while guiding the extension port cables through the center hole.\n",
+                "Double check the orientation of the part before placing it, so that the cutouts for the components at the back of the torso fit correctly.\n",
+                "::info-box{type=\"warning\" , title=\"Check for pinched cables\"}",
+                "Double check that no cable is pinched between the top and bottom parts of the torso.",
+                "::",
+                "## 2 - Screw the Torso-Top part",
+                "Now, use 8 screws to attach the `Torso-Top` part to the `Torso-Bottom` part.\n",
+                "Make sure that the top part sits flush with the bottom part of the torso. If it doesn't, check that no cable is pinched and that the internal components are placed correctly."
             ]
         },
         {
-            "name": "Torso Closure",
+            "name": "Extension Port",
             "content": [
-                "Place the Torso Top (with 2 extension cables through the central hole, ! check that no cable is pinched)",
-                "Screw the Torso Top to the Torso (8 screws)"
+                "Now that the torso is closed, let's place the extension port on it.",
+                "## 1 - Connect the cables",
+                "Take the two cables that are coming out of the center hole of the torso, and connect them to the `Extension Port` PCB.\n",
+                "Check the orientation of the connectors before connecting them. You should hear a click when the connectors are properly connected.",
+                "## 2 - Place the Extension Port",
+                "Now that the cables are connected, take the `Extension Port` part, and place it on top of the torso while twisting it to enroll the cables in the center hole.\n",
+                "Push the cables down in the center hole to make sure they don't get pinched when placing the `Extension Port` part.",
+                "## 3 - Screw the Extension Port",
+                "Once the Extension Port sits flush with the torso, use 4 screws to secure it in place.\n"
             ]
         },
         {
-            "name": "Adding the Extension Port",
+            "name": "Leg Decorations",
             "content": [
-                "Connect the 2 Extension Port cables to the Extension Port PCB (! orientation)",
-                "Place the Extension Port on the Torso (twist the cables and push them into the torso)",
-                "Screw the Extension Port to the Torso (4 screws)"
+                "Great! Let's make the legs look good by adding the decorative parts to them.",
+                "## 1 - Place the `Leg-Top Plate` parts",
+                "Add 3 clips to four `Leg-Top Plate` parts using the `Clip Tool`, and then clip them on top of the `Leg-Top` parts of each leg.\n",
+                "Guide the servomotor and contact sensor cables on the side of the leg, so that they don't get pinched when placing the `Leg-Top Plate` parts.\n",
+                "Once install, double check that the `Leg-Top Plate` parts sit flush with the `Leg-Top` parts, and that the cables are not pinched."
             ]
         },
         {
-            "name": "Construction and addition of ears",
+            "name": "Leg Decorations",
             "content": [
-                "Build the ears (Repeat x2)",
-                "Place the ear wings in the top of the ears",
-                "Place the ear motor arm in the top of the ears",
-                "Add clips to the bottom of the ears",
-                "Clip the bottom of the ears to the top of the ears",
-                "Place the ears on the head (! 45° angle)"
+                "Now that the `Leg-Top Plate` parts are in place, let's add the decorative parts on top!",
+                "## 2 - Place the `Leg-Top Cover Base` parts",
+                "Add 3 clips to four `Leg-Top Cover Base` parts using the `Clip Tool`, and then clip them on top of the `Leg-Top Plate` parts of each leg.\n",
+                "## 3 - Add the logo and stripes",
+                "Now, take the `Leg-Top Cover Logo` and `Leg-Top Cover Stripes` parts, add clips to them, and install them on top of the `Leg-Top Cover Base` parts of each leg.\n",
+                "Be careful, the stripes are mirrored for the left and right legs, so make sure to use the correct part for each leg."
+            ]
+        },
+        {
+            "name": "Ears",
+            "content": [
+                "Nice! The body is now ready, we'll now add the ears and we'll be done with the assembly of the robot!",
+                "## 1 - Add the Horns",
+                "Take the two `Ear-Top` parts, and two `Straight Horn` parts from the `Ear Servomotor` bags.\n",
+                "Install the horns in the holes of the `Ear-Top` parts. If you need to, push the horns in place until they sit flat against the parts.\n",
+                "## 2 - Add the Stripes",
+                "Once the horns are in place, place the two `Ear-Stripes` parts inside their holes on the `Ear-Top` parts.\n",
+                "If they don't fit, you might be trying to place the Left part on the Right side, or vice versa. Swap the parts and try again."
+            ]
+        },
+        {
+            "name": "Ears",
+            "content": [
+                "## 3 - Close the Ears",
+                "Now that the horns and stripes are in place, install two clips on each `Ear-Bottom` part using the `Clip Tool`.\n",
+                "Once the clips are in place, press the `Ear-Bottom` part on top of the `Ear-Top` part until you hear a click and the two parts are flush with each other.\n",
+                "Do the same for the other ear, and double check that the horns and stripes are still in place after closing the ears."
+            ]
+        },
+        {
+            "name": "Ears",
+            "content": [
+                "The ears are ready to be installed, so let's do that now!",
+                "## 4 - Install the ears",
+                "Take the two ears, and install them on the head by pressing them at a 45° angle on the two ear motors, until they sit flush with the head.\n",
+                "If they don't seem to fit on the axle, rotate the ears a little bit until they slide in place. Once they are installed, double check that they can rotate freely."
             ]
         }
     ]

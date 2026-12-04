@@ -7,13 +7,23 @@
             Error loading assembly.
         </div>
         <div v-else class="grid h-full min-h-0 grid-rows-[auto_minmax(0,1fr)]">
-            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 p-4 dark:border-slate-700">
+            <div class="relative flex flex-wrap items-center justify-between gap-3 p-4">
                 <div>
                     <h2 class="text-lg font-semibold"> {{ currentAssemblyStepPath.concat(currentAssemblyStep?.name ?? '').join(' > ') }} </h2>
                     <p class="text-sm text-slate-500"> {{ currentAssemblyStep?.parent?.steps?.length }} steps </p>
                 </div>
                 <div class="flex gap-1">
                     <UButton :icon="isFullscreen? 'lucide:shrink': 'lucide:expand'" variant="ghost" color="neutral" size="xl" @click="toggleFullscreen" />
+                </div>
+                <div
+                    class="absolute inset-x-0 bottom-0 h-0.5 bg-slate-200 dark:bg-slate-700"
+                    role="progressbar"
+                    aria-label="Assembly progress"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    :aria-valuenow="Math.round(assemblyProgress)"
+                >
+                    <div class="h-full bg-primary-500 transition-[width] duration-300 ease-out" :style="{ width: `${assemblyProgress}%` }" />
                 </div>
             </div>
             <div class="grid min-h-0 grid-cols-1 grid-rows-2 md:grid-cols-2 md:grid-rows-1 divide-x-0 divide-y-2 md:divide-x-2 md:divide-y-0 divide-slate-200 dark:divide-slate-700">
@@ -29,7 +39,7 @@
                     <div class="flex justify-between items-center">
                         <UButton icon="lucide:chevron-left" variant="soft" color="neutral" size="xl" label="Prev" :disabled="prevAssemblyStepStatus === null" :loading="prevAssemblyStepStatus === undefined" @click="onPrevClicked" />
                         <div class="w-fit h-fit">
-                            {{ currentAssemblyStepIndex + 1 }} / {{ currentAssemblyStep?.parent?.steps?.length }}
+                            {{ currentAssemblyStepIndex + 1 }} / {{ assemblySteps.length }}
                         </div>
                         <UButton icon="lucide:chevron-right" trailing variant="soft" size="xl" label="Next" :disabled="nextAssemblyStepStatus === null" :loading="nextAssemblyStepStatus === undefined" @click="onNextClicked" />
                     </div>
@@ -48,19 +58,33 @@
 import { Markdown } from '@comark/vue';
 import InfoBox from './InfoBox.vue';
 import AssemblyH1 from './AssemblyH1.vue';
+import AssemblyH2 from './AssemblyH2.vue';
+import Logo from './Logo.vue';
+import InProgress from '../InProgress.vue';
+import ProseA from './ProseA.vue';
+import BigButton from './BigButton.vue';
+import Center from './Center.vue';
 
 const customComponents = {
     InfoBox,
-    h1: AssemblyH1
+    h1: AssemblyH1,
+    h2: AssemblyH2,
+    Logo,
+    InProgress,
+    ProseA,
+    BigButton,
+    Center
 };
 
 const props = defineProps<{
     root: string;
 }>();
 
+const route = useRoute();
+const router = useRouter();
 const isFullscreen = ref(false);
 const parent = ref<HTMLElement | null>(null);
-const menuModalOpen = ref(false);
+// const menuModalOpen = ref(false);
 
 onMounted(() => {
     // Handle fullscreen
@@ -72,10 +96,13 @@ onMounted(() => {
 
     // fetch assembly
     fetchAssemblyNode(props.root)
-        .then((node) => {
-            assemblyTreeRoot = new AssemblyLevel(node, null);
-            assemblyTreeRootStatus.value = assemblyTreeRoot;
-            setCurrentAssemblyStep(assemblyTreeRoot.steps?.[0] as AssemblyStep);
+        .then(async (node) => {
+            const rootLevel = new AssemblyLevel(node, null);
+            assemblyTreeRoot = rootLevel;
+            assemblyTreeRootStatus.value = rootLevel;
+            assemblySteps.value = await collectAssemblySteps(rootLevel);
+            const initialStep = getAssemblyStepForQuery(route.query.step);
+            if (initialStep) await setCurrentAssemblyStep(initialStep);
         })
         .catch((err) => {
             assemblyTreeRoot = null;
@@ -199,6 +226,16 @@ class AssemblyLevel {
     }
 }
 
+async function collectAssemblySteps(level: AssemblyLevel): Promise<AssemblyStep[]> {
+    if (!level.loaded) await level.load();
+    const steps: AssemblyStep[] = [];
+    for (const step of level.steps ?? []) {
+        if (step instanceof AssemblyLevel) steps.push(...await collectAssemblySteps(step));
+        else steps.push(step);
+    }
+    return steps;
+}
+
 async function findFirstStep(level: AssemblyLevel, self: AssemblyStep|AssemblyLevel): Promise<AssemblyStep|null> {
     if (!level.loaded) await level.load();
     if (!level.steps || !level.steps.length) return null;
@@ -244,6 +281,7 @@ async function findPrevStep(currentStep: AssemblyStep): Promise<AssemblyStep|nul
 let assemblyTreeRoot: AssemblyLevel|undefined|null = undefined; // undefined = not loaded, null = error
 const assemblyTreeRootStatus = ref<AssemblyLevel|undefined>(undefined);
 const currentAssemblyStep = ref<AssemblyStep|undefined>(undefined);
+const assemblySteps = ref<AssemblyStep[]>([]);
 let nextAssemblyStep: AssemblyStep|undefined|null = undefined;
 const nextAssemblyStepStatus = ref<AssemblyStep|undefined|null>(undefined);
 let prevAssemblyStep: AssemblyStep|undefined|null = undefined;
@@ -252,6 +290,30 @@ const prevAssemblyStepStatus = ref<AssemblyStep|undefined|null>(undefined);
 const currentAssemblyStepPath = ref<string[]>([]);
 const currentAssemblyStepIndex = ref<number>(-1);
 const currentAssemblyStepImageSrc = ref<string>('');
+const assemblyProgress = computed(() => {
+    const totalSteps = assemblySteps.value.length;
+    if (!totalSteps) return 0;
+    if (totalSteps === 1) return currentAssemblyStepIndex.value === 0 ? 100 : 0;
+    return Math.max(0, Math.min(100, currentAssemblyStepIndex.value / (totalSteps - 1) * 100));
+});
+
+function getAssemblyStepForQuery(value: unknown): AssemblyStep|undefined {
+    const stepNumber = typeof value === 'string' ? Number(value) : NaN;
+    if (Number.isInteger(stepNumber) && stepNumber >= 1 && stepNumber <= assemblySteps.value.length) {
+        return assemblySteps.value[stepNumber - 1] as AssemblyStep;
+    }
+    return assemblySteps.value[0] as AssemblyStep;
+}
+
+watch(() => route.query.step, (value) => {
+    const step = getAssemblyStepForQuery(value);
+    if (!step) return;
+
+    const stepNumber = assemblySteps.value.indexOf(step) + 1;
+    if (step !== currentAssemblyStep.value || route.query.step !== String(stepNumber)) {
+        void setCurrentAssemblyStep(step);
+    }
+});
 
 function getStepPath(step: AssemblyStep): string[] {
     const path: string[] = [];
@@ -271,8 +333,12 @@ async function setCurrentAssemblyStep(step: AssemblyStep) {
     prevAssemblyStepStatus.value = undefined;
 
     currentAssemblyStepPath.value = getStepPath(step);
-    currentAssemblyStepIndex.value = step.parent?.steps?.indexOf(step) ?? -1;
+    currentAssemblyStepIndex.value = assemblySteps.value.indexOf(step);
     currentAssemblyStepImageSrc.value = resolvePath(currentAssemblyStepPath.value.join("/"), step.image);
+    const stepNumber = currentAssemblyStepIndex.value + 1;
+    if (stepNumber > 0 && route.query.step !== String(stepNumber)) {
+        await router.replace({ query: { ...route.query, step: String(stepNumber) } });
+    }
 
     nextAssemblyStep = await findNextStep(step);
     nextAssemblyStepStatus.value = nextAssemblyStep;

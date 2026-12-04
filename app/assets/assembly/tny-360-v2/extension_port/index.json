@@ -1,26 +1,43 @@
 {
-    "name": "Extension Port Assembly",
+    "name": "Extension Port",
     "steps": [
         {
             "name": "Decoration",
             "content": [
-                "Place the clips in the 6 wings",
-                "Clip the wings to the Extension Port",
-                "Place the clips in the logo",
-                "Clip the logo to the Extension Port"
+                "We'll now make the **Extension Port**, before closing the whole robot and finishing this assembly.",
+                "## Add the Decorations",
+                "First, the fun part!\n",
+                "Take all the decorative parts of the `Extension Port`, and use clips to attach them to the `Extension Port` part.\n",
+                "You know the drill by now, use the `Clip Tool` to insert the clips, and then press down on the decorative parts to clip them in place!",
+                "::info-box{type=\"warning\" , title=\"Don't mix up the wings!\"}",
+                "The `Extension Port` has 3 \"wings\" on each side. And they are mirrored for the left and right sides.  ",
+                "Make sure to use the correct wing for each side :)",
+                "::"
             ]
         },
         {
             "name": "PCB",
             "content": [
-                "Place the PCB in the Extension Port (check orientation using the silicon)",
-                "Screw the PCB to the Extension Port (4 screws)"
+                "You `Extension Port` is looking good! Let's add the PCB to it now.\n",
+                "## 1 - Add the Extension Port PCB",
+                "Take the `Extension Port` PCB, and place it in the hole of the `Extension Port` part.  ",
+                "Double check the orientation of the PCB before placing it by looking at the markings on the PCB and ensuring they match the footprint of the hole.\n",
+                "Once the PCB is in place, use 2 screws to secure it to the `Extension Port` part.",
+                "## 2 - Add the Cover",
+                "Now that the PCB is in place, take the `Extension Port Cover` part, and use 4 screws to attach it on top of the `Extension Port` hole and cover the PCB.\n",
+                "If the cover doesn't sit flush with the part, double check its orientation :)"
             ]
         },
         {
-            "name": "Closing",
+            "name": "Cables",
             "content": [
-                "Screw the Extension Port Cover to the Extension Port (4 screws)"
+                "Now that the Extension Port is ready, let's add its two cables in the torso.",
+                "## 1 - Add the Backbone cable",
+                "First, take the cable with 4 pins on each side (`JST-PH 4P`), and connect it to the `Extension Port` :logo{name=\"plug\"} connector of the `Backbone` PCB.  ",
+                "Leave the other end of the cable for now, we'll connect it to the `Extension Port` later.",
+                "## 2 - Add the Buck Converter cable",
+                "First, take the cable with 2 rows of 3 pins on each side (`JST-PHD 2x3P`), and connect it to the `Extension Port` :logo{name=\"plug\"} connector of the `Buck Converter` PCB.  ",
+                "As with the other cable, leave the other end of the cable for now, we'll connect it later."
             ]
         }
     ]

@@ -1,12 +1,38 @@
 {
-    "name": "Top Assembly",
+    "name": "Top",
     "steps": [
         {
-            "name": "Screw servomotor to Top (4 screws)",
+            "name": "Horn",
             "content": [
-                "Screw servomotor to Top (4 screws)",
-                "Screw Bottom to Top (align markings)",
-                "Add extension cable to servomotor (! connector orientation)"
+                "Let's make the **top part of each leg** of the robot. We'll start with the `Leg-Top-L` part, and then repeat the process for the 3 other legs.",
+                "## 1 - Place the Round Metal Horn",
+                "As the `Leg-Bottom` assembly, we'll start by placing the `Round Metal Horn` in the hole of the top part of the leg, and screw it in place using the four screws.",
+                "::info-box{type=\"tip\", title=\"Screw evenly\"}",
+                "When screwing the horn in place, make sure to first place all four screws in their holes and screw them in a little bit, then go back and tighten them all evenly.  ",
+                "This will ensure that the horn is placed straight and flush with the part.",
+                "::"
+            ]
+        },
+        {
+            "name": "Servomotor",
+            "content": [
+                "Now that the horn is in place, let's add the servo motor!",
+                "## 2 - Place the Leg Servomotor",
+                "Take one `Leg Servomotor` and four screws from its bag.  ",
+                "Place the servomotor in the hole of the `Leg-Top` part of the leg, and screw it in place using the four screws.",
+                "::info-box{type=\"warning\", title=\"Servomotor orientation\"}",
+                "Check the orientation of the servomotor before screwing it in place. Its axle and cable should go towards the bottom of the `Leg-Top` part.",
+                "::"
+            ]
+        },
+        {
+            "name": "Extension cable",
+            "content": [
+                "Now that the servomotor is in place, let's attach its extension cable.",
+                "## 3 - Connect the Extension Cable",
+                "Take one `Leg Servomotor Extension Cable` and connect it to the servomotor.\n",
+                "Make sure to check the orientation of the connector before connecting it.",
+                "You should hear a click when the connector is properly connected to the servomotor."
             ]
         }
     ]

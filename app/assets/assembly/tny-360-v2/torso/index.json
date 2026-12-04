@@ -1,63 +1,165 @@
 {
-    "name": "Torso Assembly",
+    "name": "Torso",
     "steps": [
         {
-            "name": "Motor Installation (Repeat x4)",
+            "name": "Motors",
             "content": [
-                "Screw round horn + shoulder horn onto the motor (4+1 screws)",
-                "Screw the motors into the body (Axis to the side, cable under the motor, 4 screws)"
+                "**Let's now build our robot's torso!** We'll start by adding the motors, and then we'll add the electronics and the legs.\n",
+                "## 1 - Prepare the Shoulder-Horn Part",
+                "First, take four `Leg Servomotors` from their bags, as well as four `Shoulder-Horn` parts and four `Metal Round Horn` parts.\n",
+                "Attach each `Round Metal Horn` to a `Shoulder-Horn` part using the four screws from their bags. Make sure to screw them in evenly to ensure the horn is flush with the part.\n",
+                "## 2 - Attach it to the Servomotor",
+                "Now that the `Shoulder-Horn` parts are ready, use one screw from each servomotor bag to attach them to a `Leg Servomotor`.\n",
+                "Align the Shoulder Horn part in the direction of the servomotor's cable, and screw it in place."
             ]
         },
         {
-            "name": "Electronic Boards (PCBs) Installation",
+            "name": "Motors",
             "content": [
-                "Half-Connect the Bus Converter to the Back",
-                "Place the PCBs in the Torso (with motor cables clear)",
-                "Fully connect the PCBs to secure them in place"
+                "The motors are now ready, so let's install them in the torso.\n",
+                "## Add the servomotors",
+                "Take four `Leg Servomotors` and their screws, and place them in the torso. Screw them in place using the four screws for each servomotor.\n",
+                "Make sure to guide each servomotor's cables **under the servomotor (inside the channel)**, and that the cables are not pinched or pulled in any way.",
+                "::info-box{type=\"warning\", title=\"Check the orientation\"}",
+                "Make sure the servomotors are oriented correctly before screwing them in place. (Cables & axle towards the side of the torso)",
+                "::"
             ]
         },
         {
-            "name": "Leg Installation (Repeat x4)",
+            "name": "Electronics",
             "content": [
-                "Add the Shoulder Axis piece to the other side of the shoulder",
-                "Screw the servo motor to the Shoulder Axis and the Horn (4 screws)",
-                "Add the upper part of the Shoulder (check orientation)",
-                "Screw the upper part of the Shoulder in place"
+                "Now that the servomotors are in place, let's add the PCBs!",
+                "## 1 - Connect the PCBs",
+                "First, take the `Buck Converter` and the `Backbone` PCBs, and connect their XT30 connectors halfway together.\n",
+                "Leave the connectors slightly apart to allow the PCBs to be placed in the torso."
+            ]
+        },
+        {
+            "name": "Electronics",
+            "content": [
+                "## 2 - Place the PCBs in the torso",
+                "Now that the PCBs are connected, place them in the torso. Check the markings on the torso to make sure the PCBs are oriented correctly.",
+                "## 3 - Fully connect the PCBs",
+                "Once the PCBs are in place, push the two PCBs together to fully connect the XT30 connectors and secure the boards in the torso.",
+                "::info-box{type=\"warning\", title=\"Double check everything\"}",
+                "Make sure the PCBs are placed under the little notches in the torso, and that the XT30 connectors are fully connected.",
+                "::"
+            ]
+        },
+        {
+            "name": "Shoulders",
+            "content": [
+                "Now that the torso is ready, let's add the shoulders to it!",
+                "## 1 - Place the Shoulder-Axle parts",
+                "Take the four `Shoulder-Axle` parts, and place them in the holes of the torso, in front of each servomotor.",
+                "## 2 - Add the Shoulder servomotors",
+                "Take the four `Leg Servomotors` and their screws, slide them on the `Shoulder-Axle` and `Shoulder-Horn` parts, from the top.",
+                "Once they are aligned with the holes, screw them in place using the four screws from their bags.",
+                "::info-box{type=\"warning\", title=\"Check the orientation\"}",
+                "Make sure the servomotors are oriented correctly before screwing them in place.  ",
+                "The servomotor's axle and cable should be next to the `Shoulder-Axle` part.",
+                "::"
+            ]
+        },
+        {
+            "name": "Leg Installation",
+            "content": [
+                "Great, the shoulders are now ready, let's add the legs to them!",
+                "## Add the Shoulder-Top parts",
+                "Take the four `Shoulder-Top` parts, and place them on top of each servomotor.",
+                "## Screw the legs to the shoulders",
+                "Now that the `Shoulder-Top` parts are in place, take the four `Leg-Top` assemblies, and screw them to the shoulders using one screw from each servomotor bag.",
+                "::info-box{type=\"warning\", title=\"Double check which leg goes where!\"}",
+                "Each leg has a little text to help you identify which one goes where. FL = Front Left, FR = Front Right, BL = Back Left, BR = Back Right.\n",
+                "Use these markings to make sure you are screwing the correct leg to the correct shoulder.",
+                "::"
             ]
         },
         {
             "name": "Leg Wiring",
             "content": [
-                "Wire the ground sensors to the ground sensor connectors",
-                "Wire the HR motors to the HR connectors",
-                "Wire the KP motors to the KP connectors",
-                "Wire the HP motors to the HP connectors"
+                "Time to wire everything up!\n",
+                "## 1 - Guide the wires through the hole",
+                "First, Guide all the wires of the servomotors and the contact sensors through the hole behind each shoulder.\n",
+                "Make sure to leave enough slack in the wires for the shoulders and legs to move freely without pulling on them.",
+                "## 2 - Wire the servomotors",
+                "Start by wiring the `Hip-Roll` (`HR`) motors to the `Hip-Roll` (`HR`) connectors on the `Backbone` PCB.\n",
+                "Then, connect the `Hip-Pitch` (`HP`) motors to the `Hip-Pitch` (`HP`) connectors on the `Backbone` PCB.\n",
+                "Finally, connect the `Knee-Pitch` (`KP`) motors to the `Knee-Pitch` (`KP`) connectors on the `Backbone` PCB.\n",
+                "## 3 - Wire the Contact Sensors",
+                "Now that the servomotors are wired, connect the `Contact Sensors` to the `Contact Sensor` :logo{name=\"button\"} connectors on the `Backbone` PCB.\n"
             ]
         },
         {
-            "name": "Torso Wiring",
+            "name": "Cable Management",
             "content": [
-                "Add the Back 14P FPC",
-                "Add the Extension Board 4P cable",
-                "Add the Extension Board 2x3P cable",
-                "Add the Power Board cable"
+                "Maybe we need to clean up a bit...\n",
+                "Maybe your torso starts to look a bit messy with all the wires going everywhere.\n",
+                "Take a little time to clean up the wires and group them together cleanly, so that you don't have any wires pinched or pulled when closing the torso later :)"
+            ]
+        },
+        {
+            "name": "Head Ribbon Cable",
+            "content": [
+                "Everything's clean? Great! We'll continue by adding the ribbon cable for the head.\n",
+                "## Plug the ribbon cable",
+                "Take the large ribbon cable, and plug it into the `Backbone` PCB in the flat connector next to the `Brain` :logo{name=\"brain\"} logo.\n",
+                "Secure the ribbon cable in place by closing the connector's latch. Make sure the cable is fully inserted and that the latch is fully closed."
             ]
         },
         {
             "name": "Child Boards Installation",
             "content": [
-                "Add the motor controller (! orientation & Position)",
-                "Add the Analog Reader (! orientation & Position)",
-                "Add the IMU card (! orientation & Position)"
+                "Now that the ribbon cable is in place, let's add the boards on top of it!",
+                "## Add the Motor Driver PCB",
+                "Take the `Motor Driver` PCB, and place it on the connectors next to the `Motor Driver` :logo{name=\"driver\"} logo on the `Backbone`",
+                "## Add the Analog Reader",
+                "Now that the `Motor Driver` PCB is in place, do the same for the `Analog Reader` PCB, and place it on the connectors next to the `Analog Reader` :logo{name=\"reader\"} logo on the `Backbone`",
+                "## Add the IMU Board",
+                "Finally, take the `IMU` Board, and place it on the connector next to the `IMU` :logo{name=\"imu\"} logo on the `Backbone`",
+                "::info-box{type=\"danger\", title=\"Check the placement\"}",
+                "Make sure to double check the placement of the boards! They should perfectly align with the logos on the `Backbone` PCB, and the connectors should be fully plugged in.\n",
+                "A misplaced board (wrong connector, or shifted by one pin) can be irreversibly damaged when powering the robot.",
+                "::"
             ]
         },
         {
-            "name": "Back",
+            "name": "Back - Switch",
             "content": [
-                "Place the PCB in the back part",
-                "Place the board on top",
-                "Connect the Back to the bus converter",
-                "Screw in place"
+                "Let's add the back of the torso before starting the head.",
+                "## 1 - Place the Switch in the Back",
+                "Take the `Back-Body` part and place the `Back-Switch` part inside its hole.\n",
+                "Check that the two little notches of the switch are towards the right side (not the center) of the `Back-Body` part."
+            ]
+        },
+        {
+            "name": "Back - PCB",
+            "content": [
+                "## 2 - Add the Power PCB",
+                "Now that the switch is in place, take the `Power` PCB and place it in the center of the `Back-Body` part.\n",
+                "Check that the switch on the side of the `Power` PCB comes in between the two notches of the `Back-Switch` part."
+            ]
+        },
+        {
+            "name": "Back - Attach",
+            "content": [
+                "## 3 - Close the Back & Attach it",
+                "Finally, place the `Back-Plate` part on top of the `Back-Body` part, and attach it to the back of the torso by plugging it to the TX30 connector of the `Buck Converter` PCB.",
+                "## 4 - Screw the Back to the Torso",
+                "Once the back is in place, use 4 screws to secure it to the torso.\n",
+                "Check that the switch works correctly, and that the back is flush with the torso."
+            ]
+        },
+        {
+            "name": "Back - Wire",
+            "content": [
+                "The Back is now in place, so let's wire it up!\n",
+                "## Wire the Back",
+                "Take the 2-pins cable, and connect one side to the Power :logo{name=\"power\"} connector of the `Backbone` PCB, and the other side to the `Backbone` :logo{name=\"backbone\"} connector of the `Power` PCB, in the back of the torso.\n",
+                "Make sure to check the orientation of the connectors before connecting them. You should hear a click when the connectors are properly connected.",
+                "::info-box{type=\"tip\", title=\"Do some nice little wiring\"}",
+                "To make your robot look clean and organized, push the cable along the `backbone` PCB, so that it doesn't float in the middle of the torso.",
+                "::"
             ]
         }
     ]
