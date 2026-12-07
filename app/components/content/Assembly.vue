@@ -334,7 +334,7 @@ async function setCurrentAssemblyStep(step: AssemblyStep) {
 
     currentAssemblyStepPath.value = getStepPath(step);
     currentAssemblyStepIndex.value = assemblySteps.value.indexOf(step);
-    currentAssemblyStepImageSrc.value = resolvePath(currentAssemblyStepPath.value.join("/"), step.image);
+    currentAssemblyStepImageSrc.value = step.image;
     const stepNumber = currentAssemblyStepIndex.value + 1;
     if (stepNumber > 0 && route.query.step !== String(stepNumber)) {
         await router.replace({ query: { ...route.query, step: String(stepNumber) } });

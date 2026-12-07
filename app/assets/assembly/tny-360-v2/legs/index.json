@@ -14,7 +14,8 @@
                 "Make sure to align the markings on the two parts of a joint before screwing them together.",
                 "If the markings don't perfectly align, use the closest alignment possible.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Assemble.jpg"
         },
         {
             "name": "Cable Management (Bottom)",
@@ -27,7 +28,8 @@
                 "Use a small screwdriver to help increase the space between the servomotor and the cable holder, to help you slide the wires in.",
                 "::",
                 "Make sure to leave a little slack in the wires, so that the leg can move freely without pulling on them."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Cable-Bottom.jpg"
         },
         {
             "name": "Cable Management (Top)",
@@ -41,7 +43,8 @@
                 "Be careful not to pinch the wires when clipping the cable holder in place.  ",
                 "Once clipped, check that the wires can move freely and are not pinched or pulled in any way.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Cable-Top.jpg"
         },
         {
             "name": "No covers yet?",
@@ -51,7 +54,8 @@
                 "## Build the other legs",
                 "Before we start assembling the torso, make sure you have all four legs (FL, BL, BR, FR) ready, and that they are all correctly assembled and wired.\n",
                 "If you need to, you can go back and check the previous steps to make sure everything is done correctly :)"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Repeat.jpg"
         }
     ]
 }

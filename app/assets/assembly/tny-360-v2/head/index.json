@@ -14,6 +14,15 @@
             ]
         },
         {
+            "name": "Visor Plate - Peel the protective films",
+            "content": [
+                "Before installing the Visor Plate, we'll peel all the protective films from it.",
+                "## Peel the protective films",
+                "Remove the protecting films from the Screen, the camera, and the laser sensor.",
+                "Be careful not to scratch or touch these parts once the protective films are removed to avoid leaving fingerprints or dust on them."
+            ]
+        },
+        {
             "name": "Visor Plate - Installation",
             "content": [
                 "Now that our Visor Plate is ready, let's install it in the `Visor` part!",
@@ -53,9 +62,19 @@
                 "Take the `Main Board` PCB, and place the top side of the PCB on top of the two rails of the `Visor` part.\n",
                 "Then, slide the board up until it is fully seated, and push the bottom side of the PCB down until it clicks in place.  ",
                 "*You can slightly spread the two sides of the `Visor` part to help you push the PCB down if needed.*",
-                "## 2 - Connect the two ribbon cables",
+                "## 2 - Connect the two ribbon cables and the Antenna",
                 "Now that the main board is in place, connect the two ribbon cables from the `Visor` PCB and the camera to the main board.\n",
-                "For each cable, open the connector's latch, insert the cable in the connector (all the way in), and close the latch to secure it in place."
+                "For each cable, open the connector's latch, insert the cable in the connector (all the way in), and close the latch to secureit in place."
+            ]
+        },
+        {
+            "name": "Main Board - Antenna",
+            "content": [
+                "Let's connect the antenna to the main board.",
+                "## Connect the Antenna",
+                "Take the `Antenna` wire, and place it straight on top of the little connector at the center of the board.  ",
+                "Double check the orientation of the connector, and use a little pressure to push the antenna in place until it clicks.\n",
+                "Double check that the connector is all the way in, and that the antenna's wire is not pinched or bent in any way."
             ]
         },
         {
@@ -84,7 +103,7 @@
                 "The backplate is ready, let's attach it to the torso.",
                 "## 1 - Attach the Backplate",
                 "Take the `Backplate` part, and the `Torso`.\n",
-                "Place the `Backplate` parton the front of the torso, and align the holes of the two parts.\n",
+                "Place the `Backplate` part on the front of the torso, and align the holes of the two parts.\n",
                 "Use four screws to attach the backplate to the torso, and guide the two ear motor cables through the hole of the torso.",
                 "## 2 - Connect the motors",
                 "Now, connect the two ears motors to the Ear :logo{name=\"ears\"} Connectors on the `Backbone` PCB.  ",

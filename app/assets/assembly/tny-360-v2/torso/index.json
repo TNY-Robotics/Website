@@ -11,7 +11,8 @@
                 "## 2 - Attach it to the Servomotor",
                 "Now that the `Shoulder-Horn` parts are ready, use one screw from each servomotor bag to attach them to a `Leg Servomotor`.\n",
                 "Align the Shoulder Horn part in the direction of the servomotor's cable, and screw it in place."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Shoulder-Horn.jpg"
         },
         {
             "name": "Motors",
@@ -23,7 +24,8 @@
                 "::info-box{type=\"warning\", title=\"Check the orientation\"}",
                 "Make sure the servomotors are oriented correctly before screwing them in place. (Cables & axle towards the side of the torso)",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Shoulder-Install.jpg"
         },
         {
             "name": "Electronics",
@@ -32,7 +34,8 @@
                 "## 1 - Connect the PCBs",
                 "First, take the `Buck Converter` and the `Backbone` PCBs, and connect their XT30 connectors halfway together.\n",
                 "Leave the connectors slightly apart to allow the PCBs to be placed in the torso."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Electronics-1.jpg"
         },
         {
             "name": "Electronics",
@@ -44,7 +47,8 @@
                 "::info-box{type=\"warning\", title=\"Double check everything\"}",
                 "Make sure the PCBs are placed under the little notches in the torso, and that the XT30 connectors are fully connected.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Electronics-2.jpg"
         },
         {
             "name": "Shoulders",
@@ -59,7 +63,8 @@
                 "Make sure the servomotors are oriented correctly before screwing them in place.  ",
                 "The servomotor's axle and cable should be next to the `Shoulder-Axle` part.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Shoulders.jpg"
         },
         {
             "name": "Leg Installation",
@@ -73,7 +78,8 @@
                 "Each leg has a little text to help you identify which one goes where. FL = Front Left, FR = Front Right, BL = Back Left, BR = Back Right.\n",
                 "Use these markings to make sure you are screwing the correct leg to the correct shoulder.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Legs.jpg"
         },
         {
             "name": "Leg Wiring",
@@ -88,7 +94,8 @@
                 "Finally, connect the `Knee-Pitch` (`KP`) motors to the `Knee-Pitch` (`KP`) connectors on the `Backbone` PCB.\n",
                 "## 3 - Wire the Contact Sensors",
                 "Now that the servomotors are wired, connect the `Contact Sensors` to the `Contact Sensor` :logo{name=\"button\"} connectors on the `Backbone` PCB.\n"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Legs-Wire.jpg"
         },
         {
             "name": "Cable Management",
@@ -96,7 +103,8 @@
                 "Maybe we need to clean up a bit...\n",
                 "Maybe your torso starts to look a bit messy with all the wires going everywhere.\n",
                 "Take a little time to clean up the wires and group them together cleanly, so that you don't have any wires pinched or pulled when closing the torso later :)"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Clean.jpg"
         },
         {
             "name": "Head Ribbon Cable",
@@ -105,7 +113,8 @@
                 "## Plug the ribbon cable",
                 "Take the large ribbon cable, and plug it into the `Backbone` PCB in the flat connector next to the `Brain` :logo{name=\"brain\"} logo.\n",
                 "Secure the ribbon cable in place by closing the connector's latch. Make sure the cable is fully inserted and that the latch is fully closed."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-FPC.jpg"
         },
         {
             "name": "Child Boards Installation",
@@ -121,7 +130,8 @@
                 "Make sure to double check the placement of the boards! They should perfectly align with the logos on the `Backbone` PCB, and the connectors should be fully plugged in.\n",
                 "A misplaced board (wrong connector, or shifted by one pin) can be irreversibly damaged when powering the robot.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Torso-Boards.jpg"
         },
         {
             "name": "Back - Switch",
@@ -130,7 +140,8 @@
                 "## 1 - Place the Switch in the Back",
                 "Take the `Back-Body` part and place the `Back-Switch` part inside its hole.\n",
                 "Check that the two little notches of the switch are towards the right side (not the center) of the `Back-Body` part."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Back-Switch.jpg"
         },
         {
             "name": "Back - PCB",
@@ -138,7 +149,8 @@
                 "## 2 - Add the Power PCB",
                 "Now that the switch is in place, take the `Power` PCB and place it in the center of the `Back-Body` part.\n",
                 "Check that the switch on the side of the `Power` PCB comes in between the two notches of the `Back-Switch` part."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Back-PCB.jpg"
         },
         {
             "name": "Back - Attach",
@@ -148,7 +160,8 @@
                 "## 4 - Screw the Back to the Torso",
                 "Once the back is in place, use 4 screws to secure it to the torso.\n",
                 "Check that the switch works correctly, and that the back is flush with the torso."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Back-Attach.jpg"
         },
         {
             "name": "Back - Wire",
@@ -160,7 +173,18 @@
                 "::info-box{type=\"tip\", title=\"Do some nice little wiring\"}",
                 "To make your robot look clean and organized, push the cable along the `backbone` PCB, so that it doesn't float in the middle of the torso.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Back-Wire.jpg"
+        },
+        {
+            "name": "Back - Fuse",
+            "content": [
+                "One last step on the back : The fuse!\n",
+                "## Add the Fuse",
+                "Take the `20A Fuse` and insert it in the fuse holder of the `Power` PCB, in the back of the torso.\n",
+                "Make sure the fuse is fully inserted so that it doesn't come out when moving the robot around."
+            ],
+            "image": "/docs/images/V2/Assembly/Torso/Back-Fuse.jpg"
         }
     ]
 }

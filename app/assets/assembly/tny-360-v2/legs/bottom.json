@@ -11,7 +11,8 @@
                 "When screwing the horn in place, make sure to first place all four screws in their holes and screw them in a little bit, then go back and tighten them all evenly.  ",
                 "This will ensure that the horn is placed straight and flush with the part.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Bottom-Horn.jpg"
         },
         {
             "name": "Contact Sensor",
@@ -21,7 +22,8 @@
                 "Take one `Contact Sensor` and one `Contact Sensor Wire`.  ",
                 "Connect the wire to the sensor, and place the sensor in the hole of the bottom part of the leg.\n",
                 "Once the sensor is in place, route the wire through the hole in the bottom part of the leg, and push the connector through the hole below the `Round Metal Horn`."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Bottom-Sensor.jpg"
         },
         {
             "name": "Covers (Clip tool)",
@@ -37,7 +39,8 @@
                 "::info-box{type=\"tip\", title=\"You have spare clips!\"",
                 "The clips can break if you don't use the tool properly, but don't worry! You have spare clips, so if you break one, just use another one.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Bottom-Clips.jpg"
         },
         {
             "name": "Covers",
@@ -51,7 +54,8 @@
                 "## 4 - Clip the Base Cover in place",
                 "Now that the clips are in place, take the `Leg-Bottom Base Cover` part and place it on top of the `Leg-Bottom` part.",
                 "Align the holes with the clips, and press down straight until you hear a click. The cover is now in place!"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Bottom-Covers.jpg"
         },
         {
             "name": "Covers",
@@ -61,7 +65,8 @@
                 "Take the `Leg-Bottom Top Cover`, insert a clip in its hole, and attach it to the top of the `Base Cover`.",
                 "## 6 - Place the Bottom Cover",
                 "Finally, take the `Leg-Bottom Bottom Cover`, insert two clips in its holes, and attach it to the bottom of the `Base Cover`."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Bottom-Covers-2.jpg"
         },
         {
             "name": "Paw",
@@ -72,7 +77,8 @@
                 "::info-box{type=\"note\", title=\"Magnet orientation\"}",
                 "The magnet has a polarity, but it doesn't matter which way you insert it. The contact sensor will work either way.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Bottom-Paw.jpg"
         },
         {
             "name": "Repeat",
@@ -80,7 +86,8 @@
                 "And ... **Done!**\n\nYou have now made a `Leg-Bottom` assembly for one leg of the robot.  ",
                 "Now, you can repeat the same process for the other three legs, and you'll have all four `Leg-Bottom` assemblies ready to be installed in the robot!\n",
                 "Don't forget to check the orientation of the parts when assembling the other legs, as they are mirrored for the left and right sides!"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Legs/Leg-Bottom-Repeat.jpg"
         }
     ]
 }
