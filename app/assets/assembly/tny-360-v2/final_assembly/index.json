@@ -7,7 +7,8 @@
                 "::info-box{type=\"danger\" , title=\"We are now at the final steps of the assembly!\"}",
                 "Before we start to close the robot, it's a good idea to double check that everything is in place, oriented and connected properly.",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Check.jpg"
         },
         {
             "name": "Close Torso",
@@ -22,7 +23,8 @@
                 "## 2 - Screw the Torso-Top part",
                 "Now, use 8 screws to attach the `Torso-Top` part to the `Torso-Bottom` part.\n",
                 "Make sure that the top part sits flush with the bottom part of the torso. If it doesn't, check that no cable is pinched and that the internal components are placed correctly."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Close-Top.jpg"
         },
         {
             "name": "Extension Port",
@@ -36,7 +38,8 @@
                 "Push the cables down in the center hole to make sure they don't get pinched when placing the `Extension Port` part.",
                 "## 3 - Screw the Extension Port",
                 "Once the Extension Port sits flush with the torso, use 4 screws to secure it in place.\n"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/ExtPort.jpg"
         },
         {
             "name": "Leg Decorations",
@@ -46,7 +49,8 @@
                 "Add 3 clips to four `Leg-Top Plate` parts using the `Clip Tool`, and then clip them on top of the `Leg-Top` parts of each leg.\n",
                 "Guide the servomotor and contact sensor cables on the side of the leg, so that they don't get pinched when placing the `Leg-Top Plate` parts.\n",
                 "Once install, double check that the `Leg-Top Plate` parts sit flush with the `Leg-Top` parts, and that the cables are not pinched."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Leg-Top.jpg"
         },
         {
             "name": "Leg Decorations",
@@ -57,7 +61,8 @@
                 "## 3 - Add the logo and stripes",
                 "Now, take the `Leg-Top Cover Logo` and `Leg-Top Cover Stripes` parts, add clips to them, and install them on top of the `Leg-Top Cover Base` parts of each leg.\n",
                 "Be careful, the stripes are mirrored for the left and right legs, so make sure to use the correct part for each leg."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Leg-Deco.jpg"
         },
         {
             "name": "Ears",
@@ -69,25 +74,37 @@
                 "## 2 - Add the Stripes",
                 "Once the horns are in place, place the two `Ear-Stripes` parts inside their holes on the `Ear-Top` parts.\n",
                 "If they don't fit, you might be trying to place the Left part on the Right side, or vice versa. Swap the parts and try again."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Ears.jpg"
         },
         {
-            "name": "Ears",
+            "name": "Ears - Close",
             "content": [
                 "## 3 - Close the Ears",
                 "Now that the horns and stripes are in place, install two clips on each `Ear-Bottom` part using the `Clip Tool`.\n",
                 "Once the clips are in place, press the `Ear-Bottom` part on top of the `Ear-Top` part until you hear a click and the two parts are flush with each other.\n",
                 "Do the same for the other ear, and double check that the horns and stripes are still in place after closing the ears."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Ears-Close.jpg"
         },
         {
-            "name": "Ears",
+            "name": "Ears - Install",
             "content": [
                 "The ears are ready to be installed, so let's do that now!",
                 "## 4 - Install the ears",
                 "Take the two ears, and install them on the head by pressing them at a 45° angle on the two ear motors, until they sit flush with the head.\n",
                 "If they don't seem to fit on the axle, rotate the ears a little bit until they slide in place. Once they are installed, double check that they can rotate freely."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Ears-Install.jpg"
+        },
+        {
+            "name": "Battery Holder",
+            "content": [
+                "It may be a good idea to install the battery holder, so that we can add batteries and use the robot :)",
+                "## Install the battery holder",
+                "Take the battery holder, and install it on the bottom of the robot using 4 screws."
+            ],
+            "image": "/docs/images/V2/Assembly/Final/Battery-Holder.jpg"
         }
     ]
 }

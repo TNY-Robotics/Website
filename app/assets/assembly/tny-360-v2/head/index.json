@@ -11,7 +11,8 @@
                 "## 2 - Add the Ribbon Cable",
                 "Now, insert the small ribbon cable *(not the one from the camera)* in the `Visor` PCB's connector. Make sure the cable is facing the right way, and that it is fully seated in the connector.\n",
                 "Once the cable is in place, close the connector's latch to secure it in place."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Visor-Parts.jpg"
         },
         {
             "name": "Visor Plate - Peel the protective films",
@@ -20,7 +21,8 @@
                 "## Peel the protective films",
                 "Remove the protecting films from the Screen, the camera, and the laser sensor.",
                 "Be careful not to scratch or touch these parts once the protective films are removed to avoid leaving fingerprints or dust on them."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Visor-Peel.jpg"
         },
         {
             "name": "Visor Plate - Installation",
@@ -31,7 +33,8 @@
                 "Make sure the camera is aligned with the hole of the `Visor` part, and that the two ribbon cables are facing down.\n",
                 "Now, spread the two sides of the `Visor` part slightly, and push the `Visor Plate` in place until it clicks.  ",
                 "Once clicked in place, check that the `Visor Plate` is flush with the `Visor` part, and that everything is aligned correctly."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Visor-Install.jpg"
         },
         {
             "name": "Top Cover",
@@ -40,7 +43,8 @@
                 "## Place the Top Cover",
                 "Take the `Head-Top Cover` part, and place it on top of the `Visor` part.  ",
                 "Align the holes of the `Head-Top-Cover` part with the holes of the `Visor` part, and use two screws to attach the two parts together.\n"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Top-Cover.jpg"
         },
         {
             "name": "Antenna",
@@ -52,7 +56,8 @@
                 "::info-box{type=\"warning\", title=\"Check the orientation\"}",
                 "Make sure the antenna is facing the right way, with the cable going towards the back of the head (away from the visor).  ",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Antenna.jpg"
         },
         {
             "name": "Main Board",
@@ -65,7 +70,8 @@
                 "## 2 - Connect the two ribbon cables and the Antenna",
                 "Now that the main board is in place, connect the two ribbon cables from the `Visor` PCB and the camera to the main board.\n",
                 "For each cable, open the connector's latch, insert the cable in the connector (all the way in), and close the latch to secureit in place."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Main-Install.jpg"
         },
         {
             "name": "Main Board - Antenna",
@@ -75,7 +81,8 @@
                 "Take the `Antenna` wire, and place it straight on top of the little connector at the center of the board.  ",
                 "Double check the orientation of the connector, and use a little pressure to push the antenna in place until it clicks.\n",
                 "Double check that the connector is all the way in, and that the antenna's wire is not pinched or bent in any way."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Antenna-Check.jpg"
         },
         {
             "name": "Backplate - Speaker",
@@ -85,7 +92,8 @@
                 "Take the `Backplate` part, and the `Speaker`.\n",
                 "Remove the protective film from the adhesive side of the speaker, and place it in the center of the `Backplate` part.  ",
                 "**Press it down to make sure it sticks well.**"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Speaker.jpg"
         },
         {
             "name": "Backplate - Ear motors",
@@ -95,7 +103,8 @@
                 "Take the `Backplate` part, and the two `Ear Motors`.\n",
                 "Use two screws from each ear motor bag to attach them to the sides of the `Backplate` part.\n",
                 "Make sure the ear motors are oriented correctly, with their cables and axles **towards the top of the head**."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Ears.jpg"
         },
         {
             "name": "Backplate - Screw",
@@ -108,7 +117,8 @@
                 "## 2 - Connect the motors",
                 "Now, connect the two ears motors to the Ear :logo{name=\"ears\"} Connectors on the `Backbone` PCB.  ",
                 "Check the orientation of the connectors, and make sure they are fully seated in their connectors."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Back-Screw.jpg"
         },
         {
             "name": "Connecting the Head",
@@ -119,7 +129,8 @@
                 "As always, check the orientation of the connector, and make sure it is fully seated in its connector.",
                 "## 2 - Connect the big ribbon cable",
                 "Now, pull the big ribbon cable from the `Backbone` PCB inside the head, and connect it to the Backbone :logo{name=\"backbone\"} connector of the `Main Board` PCB."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Connect.jpg"
         },
         {
             "name": "Closing the Head",
@@ -135,7 +146,8 @@
                 "If needed, push the ribbon cables and wires inside the head to make room for the bottom cover.",
                 "::\n",
                 "Once the bottom cover is in place, use three screws to attach it to the rest of the head."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/Head/Covers.jpg"
         }
     ]
 }

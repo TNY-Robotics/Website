@@ -13,7 +13,8 @@
                 "The `Extension Port` has 3 \"wings\" on each side. And they are mirrored for the left and right sides.  ",
                 "Make sure to use the correct wing for each side :)",
                 "::"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/ExtPort/Deco.jpg"
         },
         {
             "name": "PCB",
@@ -22,11 +23,18 @@
                 "## 1 - Add the Extension Port PCB",
                 "Take the `Extension Port` PCB, and place it in the hole of the `Extension Port` part.  ",
                 "Double check the orientation of the PCB before placing it by looking at the markings on the PCB and ensuring they match the footprint of the hole.\n",
-                "Once the PCB is in place, use 2 screws to secure it to the `Extension Port` part.",
+                "Once the PCB is in place, use 2 screws to secure it to the `Extension Port` part."
+            ],
+            "image": "/docs/images/V2/Assembly/ExtPort/PCB.jpg"
+        },
+        {
+            "name": "Cover",
+            "content": [
                 "## 2 - Add the Cover",
                 "Now that the PCB is in place, take the `Extension Port Cover` part, and use 4 screws to attach it on top of the `Extension Port` hole and cover the PCB.\n",
                 "If the cover doesn't sit flush with the part, double check its orientation :)"
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/ExtPort/Cover.jpg"
         },
         {
             "name": "Cables",
@@ -38,7 +46,8 @@
                 "## 2 - Add the Buck Converter cable",
                 "First, take the cable with 2 rows of 3 pins on each side (`JST-PHD 2x3P`), and connect it to the `Extension Port` :logo{name=\"plug\"} connector of the `Buck Converter` PCB.  ",
                 "As with the other cable, leave the other end of the cable for now, we'll connect it later."
-            ]
+            ],
+            "image": "/docs/images/V2/Assembly/ExtPort/Cables.jpg"
         }
     ]
 }
